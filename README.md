@@ -1,0 +1,2 @@
+# gm_automatic_daily_x
+gm_automatic_daily_x
